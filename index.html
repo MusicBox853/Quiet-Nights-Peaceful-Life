@@ -12,13 +12,11 @@ HTML
       margin: 32px auto;
       padding: 0 16px;
       line-height: 1.5;
+      color: #1f2328;
     }
-    iframe {
-      width: 100%;
-      height: 220px;
-      border: 0;
-      border-radius: 10px;
-      margin-bottom: 20px;
+    h1 {
+      font-size: 24px;
+      margin-bottom: 16px;
     }
     ul {
       list-style: none;
@@ -28,49 +26,36 @@ HTML
     li {
       margin-bottom: 10px;
     }
-    button {
-      width: 100%;
-      text-align: left;
+    a {
+      display: block;
       padding: 12px 14px;
       font-size: 16px;
+      color: #0969da;
+      text-decoration: none;
       border: 1px solid #d0d7de;
       border-radius: 8px;
       background: #ffffff;
-      cursor: pointer;
     }
-    button:hover {
+    a:hover {
       background: #f6f8fa;
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
   <h1>Sleep &amp; Relax Song List</h1>
 
-  <iframe
-    id="player"
-    src="https://www.youtube.com/embed/DvfSPb8VWC4"
-    title="YouTube player"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-  </iframe>
-
   <ul>
-    <li><button type="button" onclick="playSong('DvfSPb8VWC4')">1. Midnight Shower Lullaby</button></li>
-    <li><button type="button" onclick="playSong('kbdOQF3XjKI')">2. Soft Pedals at Midnight</button></li>
-    <li><button type="button" onclick="playSong('OItePi9M9h8')">3. Quiet Keys Before Dawn</button></li>
-    <li><button type="button" onclick="playSong('7WkDySq6Y9c')">4. Floating Beyond the Clouds</button></li>
-    <li><button type="button" onclick="playSong('4mAgjlE_dkU')">5. Slow Breathing Under Stars</button></li>
-    <li><button type="button" onclick="playSong('0DvSj6DAKDM')">6. Gentle Hum of Night</button></li>
-    <li><button type="button" onclick="playSong('EiDLGjfaj6w')">7. Misty Evening Drift</button></li>
-    <li><button type="button" onclick="playSong('t-scHKetq7I')">8. Gentle Hum of Night</button></li>
-    <li><button type="button" onclick="playSong('7vORdFWxIPg')">9. Moonlight Over Quiet Water</button></li>
-    <li><button type="button" onclick="playSong('OkokNfS80WY')">10. Stillness on White Keys</button></li>
+    <li><a href="https://www.youtube.com/watch?v=DvfSPb8VWC4&amp;list=RDDvfSPb8VWC4&amp;start_radio=1" target="_blank" rel="noopener">1. Midnight Shower Lullaby</a></li>
+    <li><a href="https://www.youtube.com/watch?v=kbdOQF3XjKI&amp;t=27s" target="_blank" rel="noopener">2. Soft Pedals at Midnight</a></li>
+    <li><a href="https://www.youtube.com/watch?v=OItePi9M9h8&amp;list=RDOItePi9M9h8&amp;start_radio=1" target="_blank" rel="noopener">3. Quiet Keys Before Dawn</a></li>
+    <li><a href="https://www.youtube.com/watch?v=7WkDySq6Y9c&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=5" target="_blank" rel="noopener">4. Floating Beyond the Clouds</a></li>
+    <li><a href="https://www.youtube.com/watch?v=4mAgjlE_dkU" target="_blank" rel="noopener">5. Slow Breathing Under Stars</a></li>
+    <li><a href="https://www.youtube.com/watch?v=0DvSj6DAKDM&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=23" target="_blank" rel="noopener">6. Gentle Hum of Night</a></li>
+    <li><a href="https://www.youtube.com/watch?v=EiDLGjfaj6w&amp;list=RDEiDLGjfaj6w&amp;start_radio=1" target="_blank" rel="noopener">7. Misty Evening Drift</a></li>
+    <li><a href="https://www.youtube.com/watch?v=t-scHKetq7I&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=12" target="_blank" rel="noopener">8. Gentle Hum of Night</a></li>
+    <li><a href="https://www.youtube.com/watch?v=7vORdFWxIPg&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=14" target="_blank" rel="noopener">9. Moonlight Over Quiet Water</a></li>
+    <li><a href="https://www.youtube.com/watch?v=OkokNfS80WY&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=25" target="_blank" rel="noopener">10. Stillness on White Keys</a></li>
   </ul>
-
-  <script>
-    function playSong(videoId) {
-      document.getElementById("player").src = "https://www.youtube.com/embed/" + videoId;
-    }
-  </script>
 </body>
 </html>
