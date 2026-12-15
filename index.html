@@ -4,7 +4,7 @@ HTML
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sleep &amp; Relax Song List</title>
+  <title>Sleep &amp; Relax MP3 Playlist</title>
   <style>
     body {
       font-family: system-ui, -apple-system, sans-serif;
@@ -13,49 +13,110 @@ HTML
       padding: 0 16px;
       line-height: 1.5;
       color: #1f2328;
+      background: #fafafa;
     }
     h1 {
       font-size: 24px;
-      margin-bottom: 16px;
+      margin-bottom: 20px;
     }
-    ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    li {
-      margin-bottom: 10px;
-    }
-    a {
-      display: block;
-      padding: 12px 14px;
-      font-size: 16px;
-      color: #0969da;
-      text-decoration: none;
-      border: 1px solid #d0d7de;
-      border-radius: 8px;
+    .track {
       background: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
     }
-    a:hover {
-      background: #f6f8fa;
-      text-decoration: underline;
+    .track-title {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    audio {
+      width: 100%;
     }
   </style>
 </head>
 <body>
-  <h1>Sleep &amp; Relax Song List</h1>
+  <h1>Sleep &amp; Relax MP3 Playlist</h1>
 
-  <ul>
-    <li><a href="https://www.youtube.com/watch?v=DvfSPb8VWC4&amp;list=RDDvfSPb8VWC4&amp;start_radio=1" target="_blank" rel="noopener">1. Midnight Shower Lullaby</a></li>
-    <li><a href="https://www.youtube.com/watch?v=kbdOQF3XjKI&amp;t=27s" target="_blank" rel="noopener">2. Soft Pedals at Midnight</a></li>
-    <li><a href="https://www.youtube.com/watch?v=OItePi9M9h8&amp;list=RDOItePi9M9h8&amp;start_radio=1" target="_blank" rel="noopener">3. Quiet Keys Before Dawn</a></li>
-    <li><a href="https://www.youtube.com/watch?v=7WkDySq6Y9c&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=5" target="_blank" rel="noopener">4. Floating Beyond the Clouds</a></li>
-    <li><a href="https://www.youtube.com/watch?v=4mAgjlE_dkU" target="_blank" rel="noopener">5. Slow Breathing Under Stars</a></li>
-    <li><a href="https://www.youtube.com/watch?v=0DvSj6DAKDM&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=23" target="_blank" rel="noopener">6. Gentle Hum of Night</a></li>
-    <li><a href="https://www.youtube.com/watch?v=EiDLGjfaj6w&amp;list=RDEiDLGjfaj6w&amp;start_radio=1" target="_blank" rel="noopener">7. Misty Evening Drift</a></li>
-    <li><a href="https://www.youtube.com/watch?v=t-scHKetq7I&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=12" target="_blank" rel="noopener">8. Gentle Hum of Night</a></li>
-    <li><a href="https://www.youtube.com/watch?v=7vORdFWxIPg&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=14" target="_blank" rel="noopener">9. Moonlight Over Quiet Water</a></li>
-    <li><a href="https://www.youtube.com/watch?v=OkokNfS80WY&amp;list=RDEMwT6HSBpGX0ZJerBB3rWMjg&amp;index=25" target="_blank" rel="noopener">10. Stillness on White Keys</a></li>
-  </ul>
+  <div class="track">
+    <div class="track-title">1. Stillness on White Keys</div>
+    <audio controls preload="metadata">
+      <source src="Stillness on White Keys.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">2. Soft Pedals at Midnight</div>
+    <audio controls preload="metadata">
+      <source src="Soft Pedals at Midnight.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">3. Soft Echoes in the Dark</div>
+    <audio controls preload="metadata">
+      <source src="Soft Echoes in the Dark.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">4. Slow Breathing Under Stars</div>
+    <audio controls preload="metadata">
+      <source src="Slow Breathing Under Stars.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">5. Quiet Keys Before Dawn</div>
+    <audio controls preload="metadata">
+      <source src="Quiet Keys Before Dawn.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">6. Moonlight Over Quiet Water</div>
+    <audio controls preload="metadata">
+      <source src="Moonlight Over Quiet Water.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">7. Misty Evening Drift</div>
+    <audio controls preload="metadata">
+      <source src="Misty Evening Drift.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">8. Midnight Shower Lullaby</div>
+    <audio controls preload="metadata">
+      <source src="Midnight Shower Lullaby.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">9. Gentle Hum of Night</div>
+    <audio controls preload="metadata">
+      <source src="Gentle Hum of Night.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="track">
+    <div class="track-title">10. Floating Beyond the Clouds</div>
+    <audio controls preload="metadata">
+      <source src="Floating Beyond the Clouds.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
 </body>
 </html>
+Uploading & File-Size Notes for GitHub
